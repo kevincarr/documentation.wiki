@@ -6,6 +6,6 @@
 
 #### [Setting up Git](setting-up-git)
 
-#### [Setting up GitLab](setting-up-gitlab)
+# Code Snipits
 
-# Git Workflow
+#### [Git](git)
