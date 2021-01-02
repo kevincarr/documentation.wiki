@@ -11,10 +11,10 @@
 2. Run `git commit -m"COMMENT FOR COMMIT"`
 
 ### Submit a merge request
-1. Run `git checkout master`
+1. Run `git checkout develop`
 2. Run `git pull`
 3. Run `git checkout feature/NameOfBranch`
-4. Run `git merge master`
+4. Run `git merge develop`
 5. Fix any conflicts  
 &nbsp;&nbsp;a. Run `git add -A`  
 &nbsp;&nbsp;b. Run `git commit -m"COMMENT FOR COMMIT"`  
@@ -29,14 +29,14 @@
 10. Fill out next page and click `Send pull request`
 11. Click `Create pull request` button.
 12. Fix any issues and push up any changes and repeat until branch is good
-13. Run `git checkout master`
+13. Run `git checkout develop`
 14. Run `git pull`
 
 ### Merge
 12. Click `Merge pull request`
 13. Click `Confirm merge`
 14. Click `Delete branch`
-15. Run `git checkout master`
+15. Run `git checkout develop`
 16. Run `git pull`
 
 ## Code Snipits
