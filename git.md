@@ -41,7 +41,7 @@
 
 ## Code Snipits
 Local branches  
-- Run `git branch`
+  Run `git branch`
 
 Status  
-- Run `git status`
+  Run `git status`
