@@ -40,8 +40,8 @@
 16. Run `git pull`
 
 ## Code Snipits
-Local branches
+Local branches  
 	Run `git branch`
 
-Status
+Status  
 	Run `git status`
