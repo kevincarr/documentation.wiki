@@ -1,0 +1,47 @@
+# Git Workflow
+
+## Git Workflow
+
+### Create new branch
+1. Run `git pull`
+2. Run `git checkout -b feature/NameOfBranch`
+
+### Commit changes to your branch
+1. Run `git add -A`
+2. Run `git commit -m"COMMENT FOR COMMIT"`
+
+### Submit a merge request
+1. Run `git checkout master`
+2. Run `git pull`
+3. Run `git checkout feature/NameOfBranch`
+4. Run `git merge master`
+5. Fix any conflicts
+	a. Run `git add -A`
+	b. Run `git commit -m"COMMENT FOR COMMIT"`
+	c. Close out long mesage:
+		`Esc` key
+		Run `:wq`
+6. Run `git push`
+	or: Run `git push --set-upstream origin feature/NameOfBranch`
+7. Go to GitHub
+8. Select your new branch
+9. Click `Compare pull request` button.
+10. Fill out next page and click `Send pull request`
+11. Click `Create pull request` button.
+12. Fix any issues and push up any changes and repeat until branch is good
+13. Run `git checkout master`
+14. Run `git pull`
+
+### Merge
+12. Click `Merge pull request`
+13. Click `Confirm merge`
+14. Click `Delete branch`
+15. Run `git checkout master`
+16. Run `git pull`
+
+## Code Snipits
+Local branches
+	Run `git branch`
+
+Status
+	Run `git status`
