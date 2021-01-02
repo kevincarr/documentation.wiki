@@ -1,4 +1,4 @@
-# Git Workflow
+# Git
 
 ## Git Workflow
 
@@ -15,12 +15,12 @@
 2. Run `git pull`
 3. Run `git checkout feature/NameOfBranch`
 4. Run `git merge master`
-5. Fix any conflicts
-	a. Run `git add -A`
-	b. Run `git commit -m"COMMENT FOR COMMIT"`
-	c. Close out long mesage:
-		`Esc` key
-		Run `:wq`
+5. Fix any conflicts  
+&nbsp;&nbsp;a. Run `git add -A`  
+&nbsp;&nbsp;b. Run `git commit -m"COMMENT FOR COMMIT"`  
+&nbsp;&nbsp;c. Close out long message:  
+&nbsp;&nbsp;&nbsp;&nbsp;`Esc` key  
+&nbsp;&nbsp;&nbsp;&nbsp;Run `:wq`  
 6. Run `git push`
 	or: Run `git push --set-upstream origin feature/NameOfBranch`
 7. Go to GitHub
