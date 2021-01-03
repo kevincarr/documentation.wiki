@@ -6,7 +6,7 @@
 
 #### [Setting up Git](setting-up-git)
 
-# Code Snipits
+# Program References
 
 #### [Git](git)
 
