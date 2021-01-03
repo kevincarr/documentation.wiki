@@ -32,12 +32,12 @@
 13. Run `git checkout develop`
 14. Run `git pull`
 
-### Merge
-12. Click `Merge pull request`
-13. Click `Confirm merge`
-14. Click `Delete branch`
-15. Run `git checkout develop`
-16. Run `git pull`
+### Merge in GitHub
+1. Click `Merge pull request`
+2. Click `Confirm merge`
+3. Click `Delete branch`
+4. Run `git checkout develop`
+5. Run `git pull`
 
 ## Code Snipits
 Local branches  
