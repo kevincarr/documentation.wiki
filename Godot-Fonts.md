@@ -3,7 +3,7 @@
 ## Import a Font
 
 1. Download a Font Family  
-&nbsp;&nbsp;(Fonts)(https://fonts.google.com/)
+&nbsp;&nbsp;[Fonts](https://fonts.google.com/)
 2. Copy the ttf into a `Fonts` folder in your project (`res:`)
 3. Inspector  > Font > Font Data > [empty] > Load
 4. Select the ttf from the `res:Fonts` location
