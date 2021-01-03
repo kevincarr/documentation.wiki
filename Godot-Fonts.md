@@ -9,5 +9,5 @@
 4. Select the ttf from the `res:Fonts` location
 5. Inspector > Settings > Size > (Put in the size you want this font to be)  
 &nbsp;&nbsp;* To use multiple font sizes you will need to save a version of the font for each size
-6. Inspector > Custom Fonts > (right click on font) > Save
+6. Inspector > Custom Fonts > (right click on font) > Save  
 &nbsp;&nbsp;* Name the saved font as font-family-size.tres
