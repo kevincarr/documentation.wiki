@@ -4,7 +4,7 @@
 
 #### [Project Organization](https://docs.godotengine.org/en/stable/getting_started/workflow/project_setup/project_organization.html)
 
-#### [Getting started](godot-getting-started)
+#### [Getting Started](godot-getting-started)
 
 #### [Export](godot-export)
 
