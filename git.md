@@ -39,9 +39,6 @@
 4. Run `git checkout develop`
 5. Run `git pull`
 
-## Code Snipits
-Local branches  
-    Run `git branch`
-
-Status  
-    Run `git status`
+## Useful Code
+Run `git branch`
+Run `git status`
