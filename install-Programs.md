@@ -3,7 +3,7 @@
 - [Laragon](https://laragon.org/download/ )
   - Install PhpMyAdmin into Laragon
     1. Download from official site [PhpMyAdmin](https://www.phpmyadmin.net/downloads)
-    2. Create a 'phpMyAdmin" in the apps folder: `{LARAGON_DIR}\etc\apps\phpMyAdmin` 
+    2. Create a `phpMyAdmin` in the apps folder: `{LARAGON_DIR}\etc\apps\phpMyAdmin` 
     3. Extract download zip to here: `{LARAGON_DIR}\etc\apps\phpMyAdmin`
     4. Change(create) the root password by right clicking on Laragon in the task bar > MySQL > Change root password
 - [Sublime Text](https://www.sublimetext.com/)

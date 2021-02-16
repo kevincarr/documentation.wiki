@@ -3,14 +3,17 @@
 ## Git Workflow
 
 ### Create new branch
+
 1. Run `git pull`
 2. Run `git checkout -b feature/NameOfBranch`
 
 ### Commit changes to your branch
+
 1. Run `git add -A`
 2. Run `git commit -m"COMMENT FOR COMMIT"`
 
 ### Submit a merge request
+
 1. Run `git checkout develop`
 2. Run `git pull`
 3. Run `git checkout feature/NameOfBranch`
@@ -32,16 +35,15 @@
 13. Run `git checkout develop`
 14. Run `git pull`
 
-### Merge
-12. Click `Merge pull request`
-13. Click `Confirm merge`
-14. Click `Delete branch`
-15. Run `git checkout develop`
-16. Run `git pull`
+### Merge in GitHub
 
-## Code Snipits
-Local branches  
-    Run `git branch`
+1. Click `Merge pull request`
+2. Click `Confirm merge`
+3. Click `Delete branch`
+4. Run `git checkout develop`
+5. Run `git pull`
 
-Status  
-    Run `git status`
+## Useful Code
+
+Run `git branch`  
+Run `git status`  
