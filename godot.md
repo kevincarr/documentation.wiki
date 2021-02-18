@@ -1,20 +1,18 @@
-# Godot
-
-## General  
+# General  
 
 #### [Official Documents](https://docs.godotengine.org/en/stable/)
 
 #### [Project Organization](https://docs.godotengine.org/en/stable/getting_started/workflow/project_setup/project_organization.html)
 
-#### [Getting Started](godot-getting-started)
+#### [Getting Started](Godot-Getting-Started)
 
-#### [Export](godot-export)
+#### [Export](Godot-Export)
 
-## Assets  
+# Assets  
 
-#### [Fonts](godot-fonts)
+#### [Fonts](Godot-Fonts)
 
-## Cursor  
+# Cursor  
 
-#### [Custom Cursor](godot-cursor-custom)
+#### [Custom Cursor](Godot-Cursor-Custom)
 

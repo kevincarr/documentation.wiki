@@ -1,13 +1,13 @@
 # New Computer Setup
 
-#### [Install Programs](install-programs)
+#### [Install Programs](Install-Programs)
 
-#### [Chrome Extentions](chrome-extentions)
+#### [Chrome Extentions](Chrome-Extentions)
 
-#### [Setting up Git](setting-up-git)
+#### [Setting up Git](Setting-Up-Git)
 
 # Program References
 
-#### [Git](git)
+#### [Git](Git)
 
-#### [Godot](godot)
+#### [Godot](Godot)

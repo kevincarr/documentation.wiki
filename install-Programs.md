@@ -1,4 +1,3 @@
-# Install Programs
 - [Composer](https://getcomposer.org/download/)
 - [Laragon](https://laragon.org/download/ )
   - Install PhpMyAdmin into Laragon

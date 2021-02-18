@@ -1,4 +1,3 @@
-# Chrome Extentions
 - [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa)
   - After it is installed go into settings to _Allow in incognito_
       - Paste in address bar(Chrome): `chrome://extensions/?id=bcjindcccaagfpapjjmafapmmgkkhgoa`

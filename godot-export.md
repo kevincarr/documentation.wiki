@@ -1,6 +1,4 @@
-# Godot Export
-
-## Download versions to export to
+# Download versions to export to
 
 1. Project > Export
 2. Manage Export Templates or Editor > Manage Export Templates
@@ -10,7 +8,7 @@
 6. Quit Godot
 7. Restart Godot
 
-## Exporting Project
+# Exporting Project
 
 1. Project > Export
 2. Add > Windows Desktop (or whatever you want)

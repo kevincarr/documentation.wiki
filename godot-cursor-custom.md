@@ -1,5 +1,3 @@
-# Custom Cursor
-
 1. Project > Project Settings...  
 2. General > Display > Mouse Cursor >
 3. Custom Image > Folder (to select image)  

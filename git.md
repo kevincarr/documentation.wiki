@@ -1,18 +1,16 @@
-# Git
+# Git Workflow
 
-## Git Workflow
-
-### Create new branch
+## Create new branch
 
 1. Run `git pull`
 2. Run `git checkout -b feature/NameOfBranch`
 
-### Commit changes to your branch
+## Commit changes to your branch
 
 1. Run `git add -A`
 2. Run `git commit -m"COMMENT FOR COMMIT"`
 
-### Submit a merge request
+## Submit a merge request
 
 1. Run `git checkout develop`
 2. Run `git pull`
@@ -35,7 +33,7 @@
 13. Run `git checkout develop`
 14. Run `git pull`
 
-### Merge in GitHub
+## Merge in GitHub
 
 1. Click `Merge pull request`
 2. Click `Confirm merge`
@@ -43,7 +41,7 @@
 4. Run `git checkout develop`
 5. Run `git pull`
 
-## Useful Code
+# Useful Code
 
 Run `git branch`  
 Run `git status`  
