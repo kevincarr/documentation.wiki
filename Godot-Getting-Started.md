@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Width   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Height  
 &nbsp;&nbsp;&nbsp;&nbsp;- Fullscreen  
-&nbsp;&nbsp;&nbsp;&nbsp;- Stretch >
+&nbsp;&nbsp;&nbsp;&nbsp;- Stretch >  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Mode > disabled  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Aspect > keep  
 
