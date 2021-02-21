@@ -3,8 +3,8 @@
 1. Project > Project Settings...  
 2. Display >  
 &nbsp;&nbsp;- Window >
-&nbsp;&nbsp;&nbsp;&nbsp;- Size
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Width  
+&nbsp;&nbsp;&nbsp;&nbsp;- Size  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Width   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Height  
 &nbsp;&nbsp;&nbsp;&nbsp;- Fullscreen  
 &nbsp;&nbsp;&nbsp;&nbsp;- Stretch >
