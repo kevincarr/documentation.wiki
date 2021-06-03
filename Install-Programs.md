@@ -9,8 +9,9 @@
   - [Install package manager](http://wbond.net/sublime_packages/package_control)
   - Installing packages:
     1. After package control is installed open the package viewer (Ctrl + Shift + p)
-    2. Type in the package you wish to install
-    3. Select the one you want to install
+    2. Select `Package Control: Install Package`
+    3. Type in the package you wish to install
+    4. Select the one you want to install
       - `Markdown`
       - `FileDiffs`
         1. Have the files open in 2 different tabs
