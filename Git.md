@@ -41,6 +41,11 @@
 4. Run `git checkout develop`
 5. Run `git pull`
 
+## Rebase
+Do this after the hotfix is merged into the main:
+1. Run `git checkout develop`
+2. Run `git rebase main`
+
 # Useful Code
 
 Run `git branch`  
